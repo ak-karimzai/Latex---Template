@@ -1,0 +1,18 @@
+# LaTeX aux files
+*.aux
+*.log
+*.out
+*.toc
+*.blg
+*.bbl
+*.bcf
+*.run.xml
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Generated PDFs
+*.pdf
+
+# Misc
+.DS_Store
